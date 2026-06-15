@@ -1,0 +1,29 @@
+task post_register.
+    show "POST /register".
+    run register.
+end.
+
+task post_login.
+    show "POST /login".
+    run login.
+end.
+
+task post_blog.
+    show "POST /post".
+    run create_post.
+end.
+
+task get_blog.
+    show "GET /post".
+    run get_post.
+end.
+
+task put_blog.
+    show "PUT /post".
+    run update_post.
+end.
+
+task delete_blog.
+    show "DELETE /post".
+    run delete_post.
+end.

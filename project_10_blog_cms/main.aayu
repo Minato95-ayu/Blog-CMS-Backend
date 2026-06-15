@@ -1,0 +1,22 @@
+use user.
+use post.
+use auth.
+use database.
+use routes.
+use api.
+
+show "=== Blog CMS ===".
+
+run start_server.
+
+run post_register.
+
+run post_login.
+
+run post_blog.
+
+run get_blog.
+
+run put_blog.
+
+run delete_blog.

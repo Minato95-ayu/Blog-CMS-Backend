@@ -1,0 +1,20 @@
+use user.
+use post.
+
+task create_post.
+    show "Post Created".
+end.
+
+task get_post.
+    show "My First Blog".
+    show "Hello World".
+    show "Ayush".
+end.
+
+task update_post.
+    show "Post Updated".
+end.
+
+task delete_post.
+    show "Post Deleted".
+end.

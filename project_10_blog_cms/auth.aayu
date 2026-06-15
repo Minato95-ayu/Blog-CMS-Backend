@@ -1,0 +1,7 @@
+task register.
+    show "User Registered".
+end.
+
+task login.
+    show "Login Success".
+end.
